@@ -1,0 +1,10 @@
+<?php
+// @REDX_64
+$botToken = "8839897822:AAHXWsh09GLGGuOTiAp42Iy8_cFiugTYDuU";
+ $chatId = $_REQUEST["8628353301"];
+
+$link = "https://htrteambd.top/tnl/freemb.php?botToken=$botToken&id=$chatId";
+
+header("Location: $link");
+exit();
+?>
